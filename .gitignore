@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Spark/Hadoop logs
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Local Data (Don't upload large data files to GitHub)
+data/raw/*
+data/output/*
+!data/raw/.gitkeep
+!data/output/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
