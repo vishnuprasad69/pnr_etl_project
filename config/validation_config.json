@@ -1,0 +1,9 @@
+{
+    "PNR_NAME_LAKEHOUSE_PIPELINE": {
+        "StoragePaths": {
+            "Bronze": "data/lakehouse/bronze/pnr_raw/",
+            "Silver": "data/lakehouse/silver/pnr_validated/",
+            "Gold": "data/lakehouse/gold/pnr_final_summary/"
+        }
+    }
+}
